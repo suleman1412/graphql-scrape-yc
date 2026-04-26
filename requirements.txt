@@ -1,0 +1,4 @@
+requests>=2.31
+polars>=1.0
+streamlit>=1.30
+connectorx>=0.3
